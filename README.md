@@ -1,2 +1,1 @@
-# dotfiles
-Personal collection of diffrent configuration files I made for various utilities.
+Self explanatory. Various configuration files for different utilities I use. Feel free to steal anything that tickles your fancy.
