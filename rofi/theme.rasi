@@ -1,0 +1,39 @@
+* {
+	text-color: #ffffff;
+	background-color: #1c2023;
+}
+inputbar {
+	children: [ entry ];
+	spacing: 8px;
+	padding: 8px;
+}
+entry {
+	placeholder: "";
+}
+window {
+	width: 30%;
+	border: 2px;
+	text-color: #ffffff;
+	border-color: #5e5c64;
+}
+listview {
+	lines: 8;
+	spacing: 8px;
+	fixed-height: true;
+	padding: 8px;
+}
+element {
+	padding: 8px;
+}
+element-icon {
+	background-color: inherit;
+	size: 32px;
+}
+element-text {
+	background-color: inherit;
+	text-color: inherit;
+}
+element selected {
+	background-color: #f5c211;
+	text-color: #1c2023;
+}

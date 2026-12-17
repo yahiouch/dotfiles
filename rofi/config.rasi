@@ -1,0 +1,9 @@
+configuration {
+	modes: "drun";
+	font: "Terminess Nerd Font Mono 14";
+	show-icons: true;
+	icon-theme: "Papirus-Dark";
+	kb-row-up: "Up";
+	kb-row-down: "Down";
+}
+@theme "/home/yahia/.config/rofi/theme.rasi"

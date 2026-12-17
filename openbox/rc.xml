@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_config>
+	<applications>
+		<application class="*">
+			<decor>no</decor>
+		</application>
+	</applications>
+	<desktops>
+		<number>9</number>
+		<firstdesk>1</firstdesk>
+		<popupTime>0</popupTime>
+		<names>
+			<name>1</name>
+			<name>2</name>
+			<name>3</name>
+			<name>4</name>
+			<name>5</name>
+			<name>6</name>
+			<name>7</name>
+			<name>8</name>
+			<name>9</name>
+		</names>
+	</desktops>
+
+	<focus>
+		<focusNew>yes</focusNew>
+		<followMouse>yes</followMouse>
+		<focusLast>yes</focusLast>
+		<underMouse>no</underMouse>
+		<focusDelay>150</focusDelay>
+		<raiseOnFocus>no</raiseOnFocus>
+	</focus>
+
+	<theme>
+		<font place="ActiveWindow">
+			<name>Terminess Nerd Font Mono</name>
+			<size>14</size>
+			<weight>normal</weight>
+			<slant>normal</slant>
+		</font>
+		<font place="InactiveWindow">
+			<name>Terminess Nerd Font Mono</name>
+			<size>14</size>
+			<weight>normal</weight>
+			<slant>normal</slant>
+		</font>
+		<font place="MenuHeader">
+			<name>Terminess Nerd Font Mono</name>
+			<size>14</size>
+			<weight>normal</weight>
+			<slant>normal</slant>
+		</font>
+		<font place="MenuItem">
+			<name>Terminess Nerd Font Mono</name>
+			<size>14</size>
+			<weight>normal</weight>
+			<slant>normal</slant>
+		</font>
+	</theme>
+
+	<keyboard>
+		<keybind key="W-1">
+			<action name="GoToDesktop"><to>1</to></action>
+		</keybind>
+		<keybind key="W-2">
+			<action name="GoToDesktop"><to>2</to></action>
+		</keybind>
+		<keybind key="W-3">
+			<action name="GoToDesktop"><to>3</to></action>
+		</keybind>
+		<keybind key="W-4">
+			<action name="GoToDesktop"><to>4</to></action>
+		</keybind>
+		<keybind key="W-5">
+			<action name="GoToDesktop"><to>5</to></action>
+		</keybind>
+		<keybind key="W-6">
+			<action name="GoToDesktop"><to>6</to></action>
+		</keybind>
+		<keybind key="W-7">
+			<action name="GoToDesktop"><to>7</to></action>
+		</keybind>
+		<keybind key="W-8">
+			<action name="GoToDesktop"><to>8</to></action>
+		</keybind>
+		<keybind key="W-9">
+			<action name="GoToDesktop"><to>9</to></action>
+		</keybind>
+		<keybind key="W-S-1">
+			<action name="SendToDesktop"><to>1</to></action>
+		</keybind>
+		<keybind key="W-S-2">
+			<action name="SendToDesktop"><to>2</to></action>
+		</keybind>
+		<keybind key="W-S-3">
+			<action name="SendToDesktop"><to>3</to></action>
+		</keybind>
+		<keybind key="W-S-4">
+			<action name="SendToDesktop"><to>4</to></action>
+		</keybind>
+		<keybind key="W-S-5">
+			<action name="SendToDesktop"><to>5</to></action>
+		</keybind>
+		<keybind key="W-S-6">
+			<action name="SendToDesktop"><to>6</to></action>
+		</keybind>
+		<keybind key="W-S-7">
+			<action name="SendToDesktop"><to>7</to></action>
+		</keybind>
+		<keybind key="W-S-8">
+			<action name="SendToDesktop"><to>8</to></action>
+		</keybind>
+		<keybind key="W-S-9">
+			<action name="SendToDesktop"><to>9</to></action>
+		</keybind>
+		<keybind key="W-Return">
+			<action name="Execute">
+				<command>alacritty</command>
+			</action>
+		</keybind>
+		<keybind key="W-d">
+			<action name="Execute">
+				<command>rofi -show drun</command>
+			</action>
+		</keybind>
+		<keybind key="W-q">
+			<action name="Close"/>
+		</keybind>
+		<keybind key="W-r">
+			<action name="Execute">
+				<command>/home/yahia/.config/polybar/launch.sh</command>
+			</action>
+		</keybind>
+		<keybind key="A-Tab">
+			<action name="NextWindow">
+				<dialog>no</dialog>
+			</action>
+		</keybind>
+		<keybind key="A-S-Tab">
+			<action name="PreviousWindow">
+				<dialog>no</dialog>
+			</action>
+		</keybind>
+		<keybind key="XF86AudioMute">
+			<action name="Execute">
+				<command>wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle</command>
+			</action>
+		</keybind>
+		<keybind key="XF86AudioRaiseVolume">
+			<action name="Execute">
+				<command>wpctl set-volume -l 1.5 @DEFAULT_AUDIO_SINK@ 5%+</command>
+			</action>
+		</keybind>
+		<keybind key="XF86AudioLowerVolume">
+			<action name="Execute">
+				<command>wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-</command>
+			</action>
+		</keybind>
+		<keybind key="XF86MonBrightnessUp">
+			<action name="Execute">
+				<command>/home/yahia/.config/polybar/brightness-up.sh</command>
+			</action>
+		</keybind>
+		<keybind key="XF86MonBrightnessDown">
+			<action name="Execute">
+				<command>/home/yahia/.config/polybar/brightness-down.sh</command>
+			</action>
+		</keybind>
+		<keybind key="W-Up">
+			<action name="Maximize"/>
+		</keybind>
+		<keybind key="W-Down">
+			<action name="Unmaximize"/>
+			<action name="MoveResizeTo">
+				<x>center</x>
+				<y>center</y>
+				<width>75%</width>
+				<height>75%</height>
+			</action>
+		</keybind>
+		<keybind key="W-Right">
+			<action name="Unmaximize"/>
+			<action name="MoveResizeTo">
+				<x>50%</x>
+				<y>0</y>
+				<width>50%</width>
+				<height>100%</height>
+			</action>
+		</keybind>
+		<keybind key="W-Left">
+			<action name="Unmaximize"/>
+			<action name="MoveResizeTo">
+				<x>0</x>
+				<y>0</y>
+				<width>50%</width>
+				<height>100%</height>
+			</action>
+		</keybind>
+	</keyboard>
+
+	<mouse>
+		<context name="Root">
+			<mousebind button="Right" action="Press">
+				<action name="ShowMenu">
+					<menu>root-menu</menu>
+				</action>
+			</mousebind>
+		</context>
+	</mouse>
+</openbox_config>
